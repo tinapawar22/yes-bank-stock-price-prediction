@@ -24,9 +24,9 @@ This project predicts the closing stock price of Yes Bank using Machine Learning
 ## Model
 
 
-- Random Forest Regressor 
-
-- 
+- Random Forest Regressor
+-  Decision Tree Regressor
+- Linear Regression
 
 ## Evaluation
 
